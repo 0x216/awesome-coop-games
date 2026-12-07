@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-10-19",
+ "generated_at": "2026-12-07",
  "source": "https://imho.run",
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "imho.run (https://imho.run)",
@@ -12,13 +12,13 @@
     3618030,
     1478500,
     4656000,
+    3314580,
     4001890,
     4069520,
     2918310,
     3904850,
     3583210,
-    2929250,
-    4380490
+    2929250
    ],
    "games": [
     {
@@ -47,6 +47,15 @@
      "year": 2026,
      "mode": "online",
      "description": "Co-op bomb defusal puzzle with three monkeys who can't see, hear, or speak"
+    },
+    {
+     "appid": 3314580,
+     "name": "Trash Day",
+     "imho_url": "https://imho.run/games/3314580/trash-day?utm_source=github",
+     "steam_url": "https://store.steampowered.com/app/3314580/",
+     "year": 2026,
+     "mode": "online",
+     "description": "Physics, Funny, 3D"
     },
     {
      "appid": 4001890,
@@ -101,15 +110,6 @@
      "year": 2026,
      "mode": "online",
      "description": "Driving, Racing, Offroad"
-    },
-    {
-     "appid": 4380490,
-     "name": "Cat Mail Co.",
-     "imho_url": "https://imho.run/games/4380490/cat-mail-co?utm_source=github",
-     "steam_url": "https://store.steampowered.com/app/4380490/",
-     "year": 2026,
-     "mode": "online",
-     "description": "Cozy cat post office sorting and delivery simulation"
     }
    ]
   },

@@ -28,13 +28,13 @@ _Top 10 co-op games released in 2026 by Wilson lower bound; 500+ reviews, 85%+ p
 - **[Flock Around](https://store.steampowered.com/app/3618030/)** (2026) · online — Co-op bird-watching and photography game with shiny hunting · [similar games](https://imho.run/games/3618030/flock-around?utm_source=github)
 - **[Big Walk](https://store.steampowered.com/app/1478500/)** (2026) · online — Co-op island exploration and puzzle-solving with friends · [similar games](https://imho.run/games/1478500/big-walk?utm_source=github)
 - **[BOMBANANA!](https://store.steampowered.com/app/4656000/)** (2026) · online — Co-op bomb defusal puzzle with three monkeys who can't see, hear, or speak · [similar games](https://imho.run/games/4656000/bombanana?utm_source=github)
+- **[Trash Day](https://store.steampowered.com/app/3314580/)** (2026) · online — Physics, Funny, 3D · [similar games](https://imho.run/games/3314580/trash-day?utm_source=github)
 - **[How to Fish](https://store.steampowered.com/app/4001890/)** (2026) · online — Chaotic fishing-shooter party game with friends, blow up fish with guns · [similar games](https://imho.run/games/4001890/how-to-fish?utm_source=github)
 - **[Super Battle Golf](https://store.steampowered.com/app/4069520/)** (2026) · online — Chaotic multiplayer golf with weapons and items, party game for friends · [similar games](https://imho.run/games/4069520/super-battle-golf?utm_source=github)
 - **[Mama's Sleeping Angels](https://store.steampowered.com/app/2918310/)** (2026) · online — Co-op extraction horror with kissing healing and cursed artifacts · [similar games](https://imho.run/games/2918310/mama-s-sleeping-angels?utm_source=github)
 - **[Approximately Up](https://store.steampowered.com/app/3904850/)** (2026) · online — Build and fly custom spacecraft across a solar system · [similar games](https://imho.run/games/3904850/approximately-up?utm_source=github)
 - **[Crashout Crew](https://store.steampowered.com/app/3583210/)** (2026) · online — Driving, Arcade, Character Customization · [similar games](https://imho.run/games/3583210/crashout-crew?utm_source=github)
 - **[over the hill](https://store.steampowered.com/app/2929250/)** (2026) · online — Driving, Racing, Offroad · [similar games](https://imho.run/games/2929250/over-the-hill?utm_source=github)
-- **[Cat Mail Co.](https://store.steampowered.com/app/4380490/)** (2026) · online — Cozy cat post office sorting and delivery simulation · [similar games](https://imho.run/games/4380490/cat-mail-co?utm_source=github)
 
 New co-op releases from the last 60 days: [RSS feed](https://imho.run/feeds/en/new-coop-games.xml) · [list on imho.run](https://imho.run/discover/new-releases-coop?utm_source=github)
 
@@ -167,4 +167,4 @@ Found a wrong co-op mode, a misleading description or a missing classic? Open an
 
 The list (names, rankings, classifications and descriptions) is published under [CC BY 4.0](LICENSE-DATA): credit imho.run (https://imho.run) when you reuse it. The generator code is [MIT](LICENSE). Game names are their owners' trademarks; Steam is a trademark of Valve Corporation. This project is not affiliated with Valve or with any game's developer or publisher.
 
-_Last generated: 2026-10-19._
+_Last generated: 2026-12-07._
