@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07",
+ "generated_at": "2026-12-15",
  "source": "https://imho.run",
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "imho.run (https://imho.run)",
@@ -10,15 +10,15 @@
    "title": "Best co-op games of 2026",
    "appids": [
     3618030,
+    5037200,
+    5279840,
+    5378110,
+    2870790,
     1478500,
     4656000,
+    5472080,
     3314580,
-    4001890,
-    4069520,
-    2918310,
-    3904850,
-    3583210,
-    2929250
+    4001890
    ],
    "games": [
     {
@@ -29,6 +29,42 @@
      "year": 2026,
      "mode": "online",
      "description": "Co-op bird-watching and photography game with shiny hunting"
+    },
+    {
+     "appid": 5037200,
+     "name": "just volleyball",
+     "imho_url": "https://imho.run/games/5037200/just-volleyball?utm_source=github",
+     "steam_url": "https://store.steampowered.com/app/5037200/",
+     "year": 2026,
+     "mode": "online+local",
+     "description": "Arcade-style online volleyball with deep skill ceiling and character customizati"
+    },
+    {
+     "appid": 5279840,
+     "name": "SCRAPSCRAP",
+     "imho_url": "https://imho.run/games/5279840/scrapscrap?utm_source=github",
+     "steam_url": "https://store.steampowered.com/app/5279840/",
+     "year": 2026,
+     "mode": "online",
+     "description": "Incremental robot cleanup game with WALL-E vibes and skill tree progression"
+    },
+    {
+     "appid": 5378110,
+     "name": "One More Lawn",
+     "imho_url": "https://imho.run/games/5378110/one-more-lawn?utm_source=github",
+     "steam_url": "https://store.steampowered.com/app/5378110/",
+     "year": 2026,
+     "mode": "online",
+     "description": "Chill co-op lawn mowing sim with a hilarious AI radio and workshop maps"
+    },
+    {
+     "appid": 2870790,
+     "name": "Dumpster Gang",
+     "imho_url": "https://imho.run/games/2870790/dumpster-gang?utm_source=github",
+     "steam_url": "https://store.steampowered.com/app/2870790/",
+     "year": 2026,
+     "mode": "online",
+     "description": "Co-op raccoon heist game with silly stealth and scavenging"
     },
     {
      "appid": 1478500,
@@ -49,6 +85,15 @@
      "description": "Co-op bomb defusal puzzle with three monkeys who can't see, hear, or speak"
     },
     {
+     "appid": 5472080,
+     "name": "SHRED A BILLION",
+     "imho_url": "https://imho.run/games/5472080/shred-a-billion?utm_source=github",
+     "steam_url": "https://store.steampowered.com/app/5472080/",
+     "year": 2026,
+     "mode": "online",
+     "description": "Cozy incremental money-shredding sim with upgrade trees"
+    },
+    {
      "appid": 3314580,
      "name": "Trash Day",
      "imho_url": "https://imho.run/games/3314580/trash-day?utm_source=github",
@@ -65,51 +110,6 @@
      "year": 2026,
      "mode": "online",
      "description": "Chaotic fishing-shooter party game with friends, blow up fish with guns"
-    },
-    {
-     "appid": 4069520,
-     "name": "Super Battle Golf",
-     "imho_url": "https://imho.run/games/4069520/super-battle-golf?utm_source=github",
-     "steam_url": "https://store.steampowered.com/app/4069520/",
-     "year": 2026,
-     "mode": "online",
-     "description": "Chaotic multiplayer golf with weapons and items, party game for friends"
-    },
-    {
-     "appid": 2918310,
-     "name": "Mama's Sleeping Angels",
-     "imho_url": "https://imho.run/games/2918310/mama-s-sleeping-angels?utm_source=github",
-     "steam_url": "https://store.steampowered.com/app/2918310/",
-     "year": 2026,
-     "mode": "online",
-     "description": "Co-op extraction horror with kissing healing and cursed artifacts"
-    },
-    {
-     "appid": 3904850,
-     "name": "Approximately Up",
-     "imho_url": "https://imho.run/games/3904850/approximately-up?utm_source=github",
-     "steam_url": "https://store.steampowered.com/app/3904850/",
-     "year": 2026,
-     "mode": "online",
-     "description": "Build and fly custom spacecraft across a solar system"
-    },
-    {
-     "appid": 3583210,
-     "name": "Crashout Crew",
-     "imho_url": "https://imho.run/games/3583210/crashout-crew?utm_source=github",
-     "steam_url": "https://store.steampowered.com/app/3583210/",
-     "year": 2026,
-     "mode": "online",
-     "description": "Driving, Arcade, Character Customization"
-    },
-    {
-     "appid": 2929250,
-     "name": "over the hill",
-     "imho_url": "https://imho.run/games/2929250/over-the-hill?utm_source=github",
-     "steam_url": "https://store.steampowered.com/app/2929250/",
-     "year": 2026,
-     "mode": "online",
-     "description": "Driving, Racing, Offroad"
     }
    ]
   },

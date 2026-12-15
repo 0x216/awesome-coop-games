@@ -1828,6 +1828,21 @@
    "Exploration"
   ]
  },
+ "2870790": {
+  "tagline": "Co-op raccoon heist game with silly stealth and scavenging",
+  "tags": [
+   "Multiplayer",
+   "Simulation",
+   "Physics",
+   "Funny",
+   "Online Co-Op",
+   "Exploration",
+   "Co-op",
+   "Action",
+   "Adventure",
+   "Loot"
+  ]
+ },
  "2881650": {
   "tagline": null,
   "tags": [
@@ -2096,6 +2111,66 @@
    "Comedy",
    "Indie",
    "3D"
+  ]
+ },
+ "5037200": {
+  "tagline": "Arcade-style online volleyball with deep skill ceiling and character customizati",
+  "tags": [
+   "Sports",
+   "Action",
+   "Multiplayer",
+   "Arcade",
+   "Volleyball",
+   "Casual",
+   "PvP",
+   "Stylized",
+   "Cute",
+   "3D"
+  ]
+ },
+ "5279840": {
+  "tagline": "Incremental robot cleanup game with WALL-E vibes and skill tree progression",
+  "tags": [
+   "Simulation",
+   "Action-Adventure",
+   "Exploration",
+   "Incremental",
+   "3D",
+   "First-Person",
+   "Futuristic",
+   "Post-apocalyptic",
+   "Automation",
+   "Controller"
+  ]
+ },
+ "5378110": {
+  "tagline": "Chill co-op lawn mowing sim with a hilarious AI radio and workshop maps",
+  "tags": [
+   "Job Simulator",
+   "Hobby Sim",
+   "Casual",
+   "Simulation",
+   "Driving",
+   "Nature",
+   "3D",
+   "First-Person",
+   "Third Person",
+   "Cooking"
+  ]
+ },
+ "5472080": {
+  "tagline": "Cozy incremental money-shredding sim with upgrade trees",
+  "tags": [
+   "Casual",
+   "Incremental",
+   "Idler",
+   "Co-op",
+   "First-Person",
+   "Simulation",
+   "Online Co-Op",
+   "Indie",
+   "Automation",
+   "Capitalism"
   ]
  }
 }
