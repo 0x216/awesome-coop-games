@@ -951,7 +951,6 @@ appid,name,steam_url,imho_url,mode,release_year,reviews_bucket
 2682580,DUCKSIDE,https://store.steampowered.com/app/2682580/,https://imho.run/games/2682580/duckside?utm_source=github,online,2024,1k+
 434050,Duke Nukem 3D: 20th Anniversary World Tour,https://store.steampowered.com/app/434050/,https://imho.run/games/434050/duke-nukem-3d-20th-anniversary-world-tour?utm_source=github,online,2016,1k+
 1892030,Dummynation,https://store.steampowered.com/app/1892030/,https://imho.run/games/1892030/dummynation?utm_source=github,online,2022,1k+
-302270,Dungeon Defenders Eternity,https://store.steampowered.com/app/302270/,https://imho.run/games/302270/dungeon-defenders-eternity?utm_source=github,online,2014,1k+
 2468730,Dungeon Stalkers,https://store.steampowered.com/app/2468730/,https://imho.run/games/2468730/dungeon-stalkers?utm_source=github,online,2025,1k+
 493900,Dungeons 3,https://store.steampowered.com/app/493900/,https://imho.run/games/493900/dungeons-3?utm_source=github,online,2017,1k+
 1643310,Dungeons 4,https://store.steampowered.com/app/1643310/,https://imho.run/games/1643310/dungeons-4?utm_source=github,online,2023,1k+
@@ -1003,7 +1002,6 @@ appid,name,steam_url,imho_url,mode,release_year,reviews_bucket
 2347080,Frosthaven,https://store.steampowered.com/app/2347080/,https://imho.run/games/2347080/frosthaven?utm_source=github,online,2026,1k+
 1134100,Frozenheim,https://store.steampowered.com/app/1134100/,https://imho.run/games/1134100/frozenheim?utm_source=github,online,2022,1k+
 3712080,Funnel Runners,https://store.steampowered.com/app/3712080/,https://imho.run/games/3712080/funnel-runners?utm_source=github,online,2026,1k+
-1331440,FUSER™,https://store.steampowered.com/app/1331440/,https://imho.run/games/1331440/fuser?utm_source=github,online,2020,1k+
 1357210,Galactic Civilizations IV,https://store.steampowered.com/app/1357210/,https://imho.run/games/1357210/galactic-civilizations-iv?utm_source=github,online,2023,1k+
 2749770,Galaxy Burger,https://store.steampowered.com/app/2749770/,https://imho.run/games/2749770/galaxy-burger?utm_source=github,online,2024,1k+
 1927780,Galaxy Life,https://store.steampowered.com/app/1927780/,https://imho.run/games/1927780/galaxy-life?utm_source=github,online,2022,1k+
@@ -1445,7 +1443,6 @@ appid,name,steam_url,imho_url,mode,release_year,reviews_bucket
 1487390,ANVIL,https://store.steampowered.com/app/1487390/,https://imho.run/games/1487390/anvil?utm_source=github,online,2023,500+
 2351560,Apocalypse Party,https://store.steampowered.com/app/2351560/,https://imho.run/games/2351560/apocalypse-party?utm_source=github,online,2023,500+
 2897700,Arizona Sunshine® Remake,https://store.steampowered.com/app/2897700/,https://imho.run/games/2897700/arizona-sunshine-remake?utm_source=github,online,2024,500+
-1185560,Astellia,https://store.steampowered.com/app/1185560/,https://imho.run/games/1185560/astellia?utm_source=github,online,2020,500+
 2275020,Backrooms Rec.,https://store.steampowered.com/app/2275020/,https://imho.run/games/2275020/backrooms-rec?utm_source=github,online,2024,500+
 4694270,Backrooms: Code Yellow,https://store.steampowered.com/app/4694270/,https://imho.run/games/4694270/backrooms-code-yellow?utm_source=github,online,2026,500+
 1218280,Bad Guys at School,https://store.steampowered.com/app/1218280/,https://imho.run/games/1218280/bad-guys-at-school?utm_source=github,online,2020,500+
@@ -1575,6 +1572,7 @@ appid,name,steam_url,imho_url,mode,release_year,reviews_bucket
 115120,Iron Brigade,https://store.steampowered.com/app/115120/,https://imho.run/games/115120/iron-brigade?utm_source=github,online,2012,500+
 1191830,Iverian Wars: Craxion vs Defugel,https://store.steampowered.com/app/1191830/,https://imho.run/games/1191830/iverian-wars-craxion-vs-defugel?utm_source=github,online,2026,500+
 4968640,Japanese Ramen Simulator,https://store.steampowered.com/app/4968640/,https://imho.run/games/4968640/japanese-ramen-simulator?utm_source=github,online,2026,500+
+4314170,Jibbers,https://store.steampowered.com/app/4314170/,https://imho.run/games/4314170/jibbers?utm_source=github,online,2026,500+
 3710,Judge Dredd: Dredd vs. Death,https://store.steampowered.com/app/3710/,https://imho.run/games/3710/judge-dredd-dredd-vs-death?utm_source=github,online,2009,500+
 979070,Just Die Already,https://store.steampowered.com/app/979070/,https://imho.run/games/979070/just-die-already?utm_source=github,online,2021,500+
 611160,Karnage Chronicles,https://store.steampowered.com/app/611160/,https://imho.run/games/611160/karnage-chronicles?utm_source=github,online,2020,500+
@@ -1595,7 +1593,6 @@ appid,name,steam_url,imho_url,mode,release_year,reviews_bucket
 5427110,Lost Bitcoin,https://store.steampowered.com/app/5427110/,https://imho.run/games/5427110/lost-bitcoin?utm_source=github,online,2026,500+
 3494520,Lost Rift,https://store.steampowered.com/app/3494520/,https://imho.run/games/3494520/lost-rift?utm_source=github,online,2025,500+
 2987800,Madoka Magica Magia Exedra,https://store.steampowered.com/app/2987800/,https://imho.run/games/2987800/madoka-magica-magia-exedra?utm_source=github,online,2025,500+
-316010,Magic Duels,https://store.steampowered.com/app/316010/,https://imho.run/games/316010/magic-duels?utm_source=github,online,2015,500+
 49470,Magic: The Gathering - Duels of the Planeswalkers 2012,https://store.steampowered.com/app/49470/,https://imho.run/games/49470/magic-the-gathering-duels-of-the-planeswalkers-2012?utm_source=github,online,2011,500+
 1078920,Main Assembly,https://store.steampowered.com/app/1078920/,https://imho.run/games/1078920/main-assembly?utm_source=github,online,2021,500+
 2918310,Mama's Sleeping Angels,https://store.steampowered.com/app/2918310/,https://imho.run/games/2918310/mama-s-sleeping-angels?utm_source=github,online,2026,500+
@@ -1651,7 +1648,6 @@ appid,name,steam_url,imho_url,mode,release_year,reviews_bucket
 797400,Railroad Corporation,https://store.steampowered.com/app/797400/,https://imho.run/games/797400/railroad-corporation?utm_source=github,online,2019,500+
 1218740,Rakion Chaos Force,https://store.steampowered.com/app/1218740/,https://imho.run/games/1218740/rakion-chaos-force?utm_source=github,online,2020,500+
 823950,Re:Legend,https://store.steampowered.com/app/823950/,https://imho.run/games/823950/re-legend?utm_source=github,online,2022,500+
-547860,Rend,https://store.steampowered.com/app/547860/,https://imho.run/games/547860/rend?utm_source=github,online,2019,500+
 2870920,Restaurats,https://store.steampowered.com/app/2870920/,https://imho.run/games/2870920/restaurats?utm_source=github,online,2025,500+
 3977290,Rewind 99,https://store.steampowered.com/app/3977290/,https://imho.run/games/3977290/rewind-99?utm_source=github,online,2026,500+
 2282790,RIFTSTORM,https://store.steampowered.com/app/2282790/,https://imho.run/games/2282790/riftstorm?utm_source=github,online,2026,500+
@@ -2011,6 +2007,5 @@ appid,name,steam_url,imho_url,mode,release_year,reviews_bucket
 1094390,Waltz of the Wizard,https://store.steampowered.com/app/1094390/,https://imho.run/games/1094390/waltz-of-the-wizard?utm_source=github,local,2019,500+
 3874440,Wires And Whiskers,https://store.steampowered.com/app/3874440/,https://imho.run/games/3874440/wires-and-whiskers?utm_source=github,local,2025,500+
 510510,WWE 2K17,https://store.steampowered.com/app/510510/,https://imho.run/games/510510/wwe-2k17?utm_source=github,local,2017,500+
-664430,WWE 2K18,https://store.steampowered.com/app/664430/,https://imho.run/games/664430/wwe-2k18?utm_source=github,local,2017,500+
 1351630,Ys IX: Monstrum Nox,https://store.steampowered.com/app/1351630/,https://imho.run/games/1351630/ys-ix-monstrum-nox?utm_source=github,local,2021,500+
 2731870,Ys X: Nordics,https://store.steampowered.com/app/2731870/,https://imho.run/games/2731870/ys-x-nordics?utm_source=github,local,2024,500+

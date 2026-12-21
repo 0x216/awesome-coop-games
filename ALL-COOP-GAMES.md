@@ -1,6 +1,6 @@
 # All co-op games on Steam with 500+ reviews
 
-2015 games: every Steam game with genuine co-op and 500+ reviews in imho.run's data. The hand-picked short list is in the [README](README.md).
+2010 games: every Steam game with genuine co-op and 500+ reviews in imho.run's data. The hand-picked short list is in the [README](README.md).
 
 - **Why 500+ reviews:** Steam has thousands of small co-op releases that few people have played. The floor keeps this list to games with enough players behind them to judge.
 - **Mode:** online, local or online + local, classified by imho.run from each game's Steam co-op categories and community tags; competitive multiplayer alone does not count and LAN-only games are left out ([classification rules](https://imho.run/datasets/steam-coop-games-by-mode?utm_source=github)).
@@ -9,13 +9,13 @@
 - The same rows as data: [CSV](data/all-coop-games.csv) · [JSON](data/all-coop-games.json).
 - **No review floor:** every co-op game imho.run classifies, as [CSV](data/all-coop-games-no-floor.csv) · [JSON](data/all-coop-games-no-floor.json) only, too long for a table here ([dataset page](https://imho.run/datasets/steam-coop-games-all?utm_source=github)).
 - **License:** [CC BY 4.0](LICENSE-DATA); credit imho.run (https://imho.run) when you reuse it. Game names are their owners' trademarks. Not affiliated with Valve.
-- Regenerated weekly from imho.run's [public dataset](https://imho.run/datasets/steam-coop-games-by-mode?utm_source=github) by [`generate.py`](generate.py). Last generated: 2026-12-15.
+- Regenerated weekly from imho.run's [public dataset](https://imho.run/datasets/steam-coop-games-by-mode?utm_source=github) by [`generate.py`](generate.py). Last generated: 2026-12-21.
 
 ## Contents
 
 - [Online and local co-op](#online-and-local-co-op) (269)
-- [Online co-op only](#online-co-op-only) (1505)
-- [Local co-op only](#local-co-op-only) (241)
+- [Online co-op only](#online-co-op-only) (1501)
+- [Local co-op only](#local-co-op-only) (240)
 
 ## Online and local co-op
 
@@ -295,7 +295,7 @@
 
 ## Online co-op only
 
-1505 games, by review bucket (highest first), then by name.
+1501 games, by review bucket (highest first), then by name.
 
 | Game | Year | Mode | Reviews | Similar |
 | --- | --- | --- | --- | --- |
@@ -982,7 +982,6 @@
 | [DUCKSIDE](https://store.steampowered.com/app/2682580/) | 2024 | online | 1k+ | [similar](https://imho.run/games/2682580/duckside?utm_source=github) |
 | [Duke Nukem 3D: 20th Anniversary World Tour](https://store.steampowered.com/app/434050/) | 2016 | online | 1k+ | [similar](https://imho.run/games/434050/duke-nukem-3d-20th-anniversary-world-tour?utm_source=github) |
 | [Dummynation](https://store.steampowered.com/app/1892030/) | 2022 | online | 1k+ | [similar](https://imho.run/games/1892030/dummynation?utm_source=github) |
-| [Dungeon Defenders Eternity](https://store.steampowered.com/app/302270/) | 2014 | online | 1k+ | [similar](https://imho.run/games/302270/dungeon-defenders-eternity?utm_source=github) |
 | [Dungeon Stalkers](https://store.steampowered.com/app/2468730/) | 2025 | online | 1k+ | [similar](https://imho.run/games/2468730/dungeon-stalkers?utm_source=github) |
 | [Dungeons 3](https://store.steampowered.com/app/493900/) | 2017 | online | 1k+ | [similar](https://imho.run/games/493900/dungeons-3?utm_source=github) |
 | [Dungeons 4](https://store.steampowered.com/app/1643310/) | 2023 | online | 1k+ | [similar](https://imho.run/games/1643310/dungeons-4?utm_source=github) |
@@ -1034,7 +1033,6 @@
 | [Frosthaven](https://store.steampowered.com/app/2347080/) | 2026 | online | 1k+ | [similar](https://imho.run/games/2347080/frosthaven?utm_source=github) |
 | [Frozenheim](https://store.steampowered.com/app/1134100/) | 2022 | online | 1k+ | [similar](https://imho.run/games/1134100/frozenheim?utm_source=github) |
 | [Funnel Runners](https://store.steampowered.com/app/3712080/) | 2026 | online | 1k+ | [similar](https://imho.run/games/3712080/funnel-runners?utm_source=github) |
-| [FUSER™](https://store.steampowered.com/app/1331440/) | 2020 | online | 1k+ | [similar](https://imho.run/games/1331440/fuser?utm_source=github) |
 | [Galactic Civilizations IV](https://store.steampowered.com/app/1357210/) | 2023 | online | 1k+ | [similar](https://imho.run/games/1357210/galactic-civilizations-iv?utm_source=github) |
 | [Galaxy Burger](https://store.steampowered.com/app/2749770/) | 2024 | online | 1k+ | [similar](https://imho.run/games/2749770/galaxy-burger?utm_source=github) |
 | [Galaxy Life](https://store.steampowered.com/app/1927780/) | 2022 | online | 1k+ | [similar](https://imho.run/games/1927780/galaxy-life?utm_source=github) |
@@ -1476,7 +1474,6 @@
 | [ANVIL](https://store.steampowered.com/app/1487390/) | 2023 | online | 500+ | [similar](https://imho.run/games/1487390/anvil?utm_source=github) |
 | [Apocalypse Party](https://store.steampowered.com/app/2351560/) | 2023 | online | 500+ | [similar](https://imho.run/games/2351560/apocalypse-party?utm_source=github) |
 | [Arizona Sunshine® Remake](https://store.steampowered.com/app/2897700/) | 2024 | online | 500+ | [similar](https://imho.run/games/2897700/arizona-sunshine-remake?utm_source=github) |
-| [Astellia](https://store.steampowered.com/app/1185560/) | 2020 | online | 500+ | [similar](https://imho.run/games/1185560/astellia?utm_source=github) |
 | [Backrooms Rec.](https://store.steampowered.com/app/2275020/) | 2024 | online | 500+ | [similar](https://imho.run/games/2275020/backrooms-rec?utm_source=github) |
 | [Backrooms: Code Yellow](https://store.steampowered.com/app/4694270/) | 2026 | online | 500+ | [similar](https://imho.run/games/4694270/backrooms-code-yellow?utm_source=github) |
 | [Bad Guys at School](https://store.steampowered.com/app/1218280/) | 2020 | online | 500+ | [similar](https://imho.run/games/1218280/bad-guys-at-school?utm_source=github) |
@@ -1606,6 +1603,7 @@
 | [Iron Brigade](https://store.steampowered.com/app/115120/) | 2012 | online | 500+ | [similar](https://imho.run/games/115120/iron-brigade?utm_source=github) |
 | [Iverian Wars: Craxion vs Defugel](https://store.steampowered.com/app/1191830/) | 2026 | online | 500+ | [similar](https://imho.run/games/1191830/iverian-wars-craxion-vs-defugel?utm_source=github) |
 | [Japanese Ramen Simulator](https://store.steampowered.com/app/4968640/) | 2026 | online | 500+ | [similar](https://imho.run/games/4968640/japanese-ramen-simulator?utm_source=github) |
+| [Jibbers](https://store.steampowered.com/app/4314170/) | 2026 | online | 500+ | [similar](https://imho.run/games/4314170/jibbers?utm_source=github) |
 | [Judge Dredd: Dredd vs. Death](https://store.steampowered.com/app/3710/) | 2009 | online | 500+ | [similar](https://imho.run/games/3710/judge-dredd-dredd-vs-death?utm_source=github) |
 | [Just Die Already](https://store.steampowered.com/app/979070/) | 2021 | online | 500+ | [similar](https://imho.run/games/979070/just-die-already?utm_source=github) |
 | [Karnage Chronicles](https://store.steampowered.com/app/611160/) | 2020 | online | 500+ | [similar](https://imho.run/games/611160/karnage-chronicles?utm_source=github) |
@@ -1626,7 +1624,6 @@
 | [Lost Bitcoin](https://store.steampowered.com/app/5427110/) | 2026 | online | 500+ | [similar](https://imho.run/games/5427110/lost-bitcoin?utm_source=github) |
 | [Lost Rift](https://store.steampowered.com/app/3494520/) | 2025 | online | 500+ | [similar](https://imho.run/games/3494520/lost-rift?utm_source=github) |
 | [Madoka Magica Magia Exedra](https://store.steampowered.com/app/2987800/) | 2025 | online | 500+ | [similar](https://imho.run/games/2987800/madoka-magica-magia-exedra?utm_source=github) |
-| [Magic Duels](https://store.steampowered.com/app/316010/) | 2015 | online | 500+ | [similar](https://imho.run/games/316010/magic-duels?utm_source=github) |
 | [Magic: The Gathering - Duels of the Planeswalkers 2012](https://store.steampowered.com/app/49470/) | 2011 | online | 500+ | [similar](https://imho.run/games/49470/magic-the-gathering-duels-of-the-planeswalkers-2012?utm_source=github) |
 | [Main Assembly](https://store.steampowered.com/app/1078920/) | 2021 | online | 500+ | [similar](https://imho.run/games/1078920/main-assembly?utm_source=github) |
 | [Mama's Sleeping Angels](https://store.steampowered.com/app/2918310/) | 2026 | online | 500+ | [similar](https://imho.run/games/2918310/mama-s-sleeping-angels?utm_source=github) |
@@ -1682,7 +1679,6 @@
 | [Railroad Corporation](https://store.steampowered.com/app/797400/) | 2019 | online | 500+ | [similar](https://imho.run/games/797400/railroad-corporation?utm_source=github) |
 | [Rakion Chaos Force](https://store.steampowered.com/app/1218740/) | 2020 | online | 500+ | [similar](https://imho.run/games/1218740/rakion-chaos-force?utm_source=github) |
 | [Re:Legend](https://store.steampowered.com/app/823950/) | 2022 | online | 500+ | [similar](https://imho.run/games/823950/re-legend?utm_source=github) |
-| [Rend](https://store.steampowered.com/app/547860/) | 2019 | online | 500+ | [similar](https://imho.run/games/547860/rend?utm_source=github) |
 | [Restaurats](https://store.steampowered.com/app/2870920/) | 2025 | online | 500+ | [similar](https://imho.run/games/2870920/restaurats?utm_source=github) |
 | [Rewind 99](https://store.steampowered.com/app/3977290/) | 2026 | online | 500+ | [similar](https://imho.run/games/3977290/rewind-99?utm_source=github) |
 | [RIFTSTORM](https://store.steampowered.com/app/2282790/) | 2026 | online | 500+ | [similar](https://imho.run/games/2282790/riftstorm?utm_source=github) |
@@ -1807,7 +1803,7 @@
 
 ## Local co-op only
 
-241 games, by review bucket (highest first), then by name.
+240 games, by review bucket (highest first), then by name.
 
 | Game | Year | Mode | Reviews | Similar |
 | --- | --- | --- | --- | --- |
@@ -2049,6 +2045,5 @@
 | [Waltz of the Wizard](https://store.steampowered.com/app/1094390/) | 2019 | local | 500+ | [similar](https://imho.run/games/1094390/waltz-of-the-wizard?utm_source=github) |
 | [Wires And Whiskers](https://store.steampowered.com/app/3874440/) | 2025 | local | 500+ | [similar](https://imho.run/games/3874440/wires-and-whiskers?utm_source=github) |
 | [WWE 2K17](https://store.steampowered.com/app/510510/) | 2017 | local | 500+ | [similar](https://imho.run/games/510510/wwe-2k17?utm_source=github) |
-| [WWE 2K18](https://store.steampowered.com/app/664430/) | 2017 | local | 500+ | [similar](https://imho.run/games/664430/wwe-2k18?utm_source=github) |
 | [Ys IX: Monstrum Nox](https://store.steampowered.com/app/1351630/) | 2021 | local | 500+ | [similar](https://imho.run/games/1351630/ys-ix-monstrum-nox?utm_source=github) |
 | [Ys X: Nordics](https://store.steampowered.com/app/2731870/) | 2024 | local | 500+ | [similar](https://imho.run/games/2731870/ys-x-nordics?utm_source=github) |
